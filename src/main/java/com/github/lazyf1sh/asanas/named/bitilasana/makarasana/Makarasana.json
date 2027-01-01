@@ -1,5 +1,5 @@
 [
-{ "ru": "Тыльную часть одной ладони поместите под лоб.", "en": "Put the back of the palm under your forehead." },
+{ "ru": "Тыльную часть одной ладони поместите под лоб.", "en": "Put the back of the palm under the forehead." },
 { "silence": 500 },
 { "ru": "Другой - под подбородок.", "en": "Position the opposite palm under the chin." },
 { "silence": 1000 },
@@ -15,7 +15,7 @@
 { "silence": 2500 },
 { "ru": "Направьте внимание на пятки.", "en": "Focus your attention on your heels." },
 { "silence": 7500 },
-{ "ru": "Направьте внимание на живот.", "en": "Shift your focus to your abdomen." },
+{ "ru": "Направьте внимание на живот.", "en": "Shift the focus to your abdomen." },
 { "silence": 7500 },
 { "ru": "На мышцы спины.", "en": "Focus on the muscles of your back." },
 { "silence": 7500 },
