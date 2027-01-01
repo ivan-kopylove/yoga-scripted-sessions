@@ -1,6 +1,6 @@
 package com.github.lazyf1sh.logic;
 
-import com.github.ivan.kopylove.commons.CmdShellExecutor;
+import com.github.ivan.kopylove.commons.BinBashShellExecutor;
 import com.github.lazyf1sh.domain.Line;
 import com.github.lazyf1sh.domain.SessionParameters;
 import com.github.lazyf1sh.domain.SourceFile;
@@ -21,10 +21,10 @@ public class ToFileSaver
     private static final Logger LOGGER = LoggerFactory.getLogger(ToFileSaver.class);
 
     private final SessionParameters         sessionParameters;
-    private final CmdShellExecutor          shellExecutor;
+    private final BinBashShellExecutor          shellExecutor;
     private final RegularTextToAudioFileSpi textAudioSave;
 
-    public ToFileSaver(SessionParameters sessionParameters, CmdShellExecutor pauseGenerator, RegularTextToAudioFileSpi textAudioSave)
+    public ToFileSaver(SessionParameters sessionParameters, BinBashShellExecutor pauseGenerator, RegularTextToAudioFileSpi textAudioSave)
     {
         this.sessionParameters = sessionParameters;
         this.shellExecutor = pauseGenerator;

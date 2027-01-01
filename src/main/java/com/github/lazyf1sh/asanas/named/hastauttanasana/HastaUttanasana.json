@@ -1,6 +1,6 @@
 [
 { "silence": 1000 },
-{ "ru": "Поднимите вверх кисти.", "en": "Lift your hands upward." },
+{ "ru": "Поднимите вверх кисти.", "en": "lift the hands upward." },
 { "silence": 1000 },
 { "chance": 5, "ru": "Между кистей - расстояние плечевых суставов." },
 { "silence": 1000 },
@@ -8,7 +8,7 @@
 { "silence": 100 },
 { "chance": 2, "ru": "Нижнюю часть таза подайте вперед.", "en": "Bring the lower part of the pelvis forward." },
 { "silence": 1000 },
-{ "chance": 2, "ru": "Прогнитесь в пояснице.", "en": "Arch your lower back." },
+{ "chance": 2, "ru": "Прогнитесь в пояснице.", "en": "Arch the lower back." },
 { "silence": 1000 },
 { "ru": "Кисти отводите назад.", "en": "Move your wrists backward." },
 { "silence": 1000 },

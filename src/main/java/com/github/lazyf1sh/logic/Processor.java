@@ -1,6 +1,6 @@
 package com.github.lazyf1sh.logic;
 
-import com.github.ivan.kopylove.commons.CmdShellExecutor;
+import com.github.ivan.kopylove.commons.BinBashShellExecutor;
 import com.github.ivan.kopylove.commons.ShellExecutorParameters;
 import com.github.lazyf1sh.domain.Line;
 import com.github.lazyf1sh.domain.LineLanguage;
@@ -30,13 +30,13 @@ public class Processor
 
     private final SessionParameters       sessionParameters;
     private final ToFileSaver             toFileSaver;
-    private final CmdShellExecutor        shellExecutor;
+    private final BinBashShellExecutor    shellExecutor;
     private final SourceFileBuilderSpi    sourceFileBuilderSpi;
     private final ShellExecutorParameters shellExecutorParameters;
     private final EditDistance            ed         = new EditDistance();
     private final LevenshteinDistance     levenstein = LevenshteinDistance.getDefaultInstance();
 
-    public Processor(SessionParameters sessionParameters, ToFileSaver toFileSaver, CmdShellExecutor shellExecutor, SourceFileBuilderSpi sourceFileBuilderSpi, ShellExecutorParameters shellExecutorParameters)
+    public Processor(SessionParameters sessionParameters, ToFileSaver toFileSaver, BinBashShellExecutor shellExecutor, SourceFileBuilderSpi sourceFileBuilderSpi, ShellExecutorParameters shellExecutorParameters)
     {
         this.sessionParameters = sessionParameters;
         this.toFileSaver = toFileSaver;

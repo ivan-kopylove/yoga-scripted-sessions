@@ -23,7 +23,7 @@
 { "silence": 100 },
 { "chance": 2, "ru": "Раскройте грудную клетку.", "en": "Widen the chest." },
 { "silence": 1000 },
-{ "chance": 2, "ru": "Прогнитесь в пояснице.", "en": "Arch your lower back." },
+{ "chance": 2, "ru": "Прогнитесь в пояснице.", "en": "Arch the lower back." },
 { "silence": 1000 },
 { "chance": 30, "ru": "Шею вытяните.", "en": "Extend the neck." },
 { "silence": 5000 }

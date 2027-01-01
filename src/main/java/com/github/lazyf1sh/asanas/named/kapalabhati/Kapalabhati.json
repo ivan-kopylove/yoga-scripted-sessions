@@ -1,5 +1,5 @@
 [
-{ "ru": "Подсогните ноги.", "en": "Bend your knees slightly." },
+{ "ru": "Подсогните ноги.", "en": "Bend the knees slightly." },
 { "silence": 100 },
 { "ru": "Кисти на колени.", "en": "Place your wrists on your knees." },
 { "silence": 1000 },
@@ -9,7 +9,7 @@
 { "silence": 20000 },
 { "chance": 2, "ru": "Круг назад плечевыми суставами.", "en": "Rotate the shoulder joints backward." },
 { "silence": 100 },
-{ "chance": 2, "ru": "Поднимите лицо.", "en": "Lift your face upwards." },
+{ "chance": 2, "ru": "Поднимите лицо.", "en": "lift the face upwards." },
 { "silence": 1000 },
 { "ru": "Поднимите руки через стороны.", "en": "Raise your arms through the sides." },
 { "silence": 1000 },

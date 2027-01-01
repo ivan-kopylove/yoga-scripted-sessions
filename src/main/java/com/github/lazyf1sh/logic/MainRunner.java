@@ -1,6 +1,6 @@
 package com.github.lazyf1sh.logic;
 
-import com.github.ivan.kopylove.commons.CmdShellExecutor;
+import com.github.ivan.kopylove.commons.BinBashShellExecutor;
 import com.github.ivan.kopylove.commons.ShellExecutorParameters;
 import com.github.ivan.kopylove.commons.client.yandex.api.YandexApiJwtClient;
 import com.github.ivan.kopylove.commons.client.yandex.api.speech.YandexApiParameters;
@@ -38,6 +38,7 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 import static com.github.lazyf1sh.logic.Cache.CACHE;
 import static com.github.lazyf1sh.logic.YandexApiEnvironmentVariable.YANDEX_CLOUD_AUTHORIZED_KEY_ID;
@@ -45,6 +46,7 @@ import static com.github.lazyf1sh.logic.YandexApiEnvironmentVariable.YANDEX_CLOU
 import static com.github.lazyf1sh.logic.YandexApiEnvironmentVariable.YC_API_AUTHORIZED_KEY;
 import static com.github.lazyf1sh.logic.YandexApiEnvironmentVariable.YC_API_FOLDER_ID;
 import static com.github.lazyf1sh.logic.YandexApiEnvironmentVariable.YC_IAM_TOKEN_SOURCE;
+import static com.github.lazyf1sh.logic.YandexApiEnvironmentVariable.envsShouldNotBeBlank;
 import static java.time.Instant.now;
 
 public final class MainRunner
@@ -59,6 +61,11 @@ public final class MainRunner
     public static void main(String[] args) throws IOException
     {
         LOGGER.info("starting");
+        envsShouldNotBeBlank();
+
+        Path yandexPrivateKey = Path.of(USER_HOME, YC_API_AUTHORIZED_KEY);
+        Objects.requireNonNull(yandexPrivateKey);
+
         Files.createDirectories(Paths.get(CACHE));
 
         SessionParameters sessionParameters = new SessionParameters();
@@ -102,11 +109,9 @@ public final class MainRunner
 
     private static Processor buildDependencies(String ycApiFolderId, String iamToken1, SessionParameters sessionParameters)
     {
-
-
         YandexApiParameters apiParameters = new YandexApiParameters(ycApiFolderId, iamToken1);
         ShellExecutorParameters shellExecutorParameters = new ShellExecutorParameters(sessionParameters.getWorkingDir());
-        CmdShellExecutor shellExecutor = new CmdShellExecutor(shellExecutorParameters);
+        BinBashShellExecutor shellExecutor = new BinBashShellExecutor(shellExecutorParameters);
 
         Cache cache = new Cache(sessionParameters);
         RandomRuVoicePickerAdapter randomRuVoicePickerAdapter = new RandomRuVoicePickerAdapter(new RandomRuVoicePickerUseCase());
